@@ -1,0 +1,191 @@
+.body{
+
+}
+.container{
+
+}
+.nevegation{
+    display: flex;
+    justify-content:right;
+    align-items: center;
+    background-color:gray;
+    height: 50px;
+}
+.nevegation a {
+    float: left;
+    color: rgb(12, 12, 12);
+    text-decoration: none;
+    padding: 16px 12px;
+    font-size: 16px;
+    text-align: center;
+}
+.nevegation a:hover{
+    color: rgb(192, 56, 79);
+}
+    
+.hero{
+    display:flex;
+    justify-content: center;
+    background-color: rgba(199,199,199,255);
+    height:550px;
+    width: 100%;
+}
+.heroimage{
+    width: 100%;
+    height: 550px;
+    background-size: cover;
+}
+.heroText{
+    padding: 100px 80px 15px 15px;
+    text-align: left;
+    font-size: 50px;
+    margin: 0%;
+}
+.aboutus{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(242,242,242,255);
+    height: 500px;
+    width: 100%;
+}
+.aboutText{
+    padding: 100px 80px 100px 15px;
+    text-align: left;
+    font-size: 50px;
+    width: 50%;
+}
+.aboutImage{
+    width: 50%;
+    height: 500px;
+    background-size: cover;
+}
+.products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 100%;
+    text-align: left;
+    text-shadow: gray;
+    padding: auto;
+}
+.p1{
+    background-color: rgb(249, 249, 253);
+    width: 22%;
+    height: 250px;
+    border-radius: 15px;
+    border: solid 2px ;
+    border-color:gray;
+    padding-left: 30px;
+    margin: 3px;
+    background-color:  rgb(220,220,220);
+}
+.p2{
+    background-color: rgb(249, 249, 255);
+    width: 22%;
+    height: 250px;
+    border-radius: 15px;
+    border: solid 2px ;
+    border-color:gray;
+    padding-left: 30px;
+    margin: 3px;
+    background-color:   rgb(220,220,220);
+}
+.p3{
+    background-color:rgb(246, 246, 252);
+    width: 22%;
+    height: 250px;
+    border-radius: 15px;
+    border: solid 2px ;
+    border-color:gray;
+    padding-left: 30px;
+    margin: 3px;
+    background-color:  rgb(220,220,220);
+}
+.p4{
+    background-color:rgb(244, 244, 252);
+    width: 22%;
+    height: 250px;
+    border-radius: 15px;
+    border: solid 2px ;
+    border-color:gray;
+    padding-left: 30px;
+    margin: 3px;
+    background-color: rgb(220,220,220);
+}
+.abouttext{
+    text-align: left;
+    width: 70%;
+    height: 250px;
+    padding-top: 15px;
+    margin-left: 0.2px;
+    font-size: 20px;
+}
+.aboutimage{
+    width: 25%;
+    height: 250pxpx;
+    background-size: cover;
+   
+}
+.about{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: rgb(220,220,220) ;
+}
+
+.aboutimage img{
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+    
+}
+.p1 ul{
+    font-size: 30px;
+}
+.p1 li{
+    font-size: 20px;
+}
+.p2 ul{
+    font-size: 30px;
+}
+.p2 li{
+    font-size: 20px;
+}
+.p3 ul{
+    font-size: 30px;
+}
+.p3 li{
+    font-size: 20px;
+}
+.p4 ul{
+    font-size: 30px;
+}
+.p li{
+    font-size: 20px;
+}
+
+.footer{
+    text-align:right;
+    background-color: white;
+    width: 100%;
+    height: 450px;
+}
+.contctus{
+    text-align: left;
+    width: 50%;
+    height: 450px;
+}
+.socialmedia{
+    text-align: right;
+    width: 50%;
+    height: 450px;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
